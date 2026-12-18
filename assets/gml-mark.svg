@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Garcia ML">
+  <defs>
+    <linearGradient id="gml-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A2545"/>
+      <stop offset="100%" stop-color="#2D162B"/>
+    </linearGradient>
+    <linearGradient id="gml-arc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#76C2C7"/>
+      <stop offset="100%" stop-color="#D7E693"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#gml-bg)"/>
+  <circle cx="32" cy="32" r="24" fill="none" stroke="url(#gml-arc)" stroke-width="2" stroke-dasharray="116 35" stroke-linecap="round" transform="rotate(-38 32 32)"/>
+  <circle cx="50.4" cy="17.2" r="2.7" fill="#D7E693"/>
+  <text x="32" y="36.8" text-anchor="middle" fill="#FAF8F5" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" font-weight="600" letter-spacing="0.5">GML</text>
+</svg>
